@@ -136,7 +136,7 @@ export default function Home() {
                   <div className="flex text-accent mb-2">
                     {[...Array(5)].map((_, i) => <Star key={i} className="w-5 h-5 fill-current" />)}
                   </div>
-                  <p className="text-muted-foreground italic">"{testimonial.text}"</p>
+                  <p className="text-muted-foreground italic">{testimonial.text}</p>
                 </CardContent>
                 <CardHeader className="flex-row items-center gap-4">
                   <Avatar>
